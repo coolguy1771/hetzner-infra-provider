@@ -10,7 +10,7 @@
 # Hetzner Cloud API and the image factory); nothing from it ships otherwise.
 # The bundle is architecture-independent, so this stage runs on the build
 # platform instead of under QEMU emulation for every target.
-FROM --platform=$BUILDPLATFORM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf AS certs
+FROM --platform=$BUILDPLATFORM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc AS certs
 RUN apk add --no-cache ca-certificates
 
 FROM scratch
